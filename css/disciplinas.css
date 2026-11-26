@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:  'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: #ac0000;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    padding-right: 50px;
+    padding-left: 50px;
+}
+
+header a {
+    text-decoration: none;
+    color: white;
+}
+
+header section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+/* Conteúdo Principal */
+main {
+    flex: 1;
+    background: linear-gradient(180deg, #ac0000, #7a0000 1%);
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 40px 60px;
+    gap: 40px;
+}
+
+/* Cards das Matérias */
+#sec-opcoes {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+    max-width: 360px;
+}
+
+.btn-materias {
+    background-color: #ffffff;
+    color: #7a0000;
+    text-decoration: none;
+    font-size: 22px;
+    padding: 24px 28px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 12px 30px rgba(85, 25, 25, 0.12);
+}
+
+
+.btn-materias:hover {
+    background-color: #ac0000;
+    color: #ffffff;
+}
+
+
+/* Título Principal */
+#lado-titulo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+#titulo-disciplinas {
+    font-size: 70px;
+    color: #ffffff;
+    letter-spacing: -0.03em;
+    position: relative;
+}
+
+#lado-titulo hr {
+    width: 120px;
+    height: 2px;
+    background-color: #fff;
+}
+
+.botao-tranparente {
+    padding: 10px;
+}
+.botao-tranparente:hover {
+    background-color: #fff;
+    text-decoration: none;
+    color: #551919;
+    border-radius: 10px;
+}
+
+.botao-branco {
+    background-color: #fff;
+    padding: 10px;
+    text-decoration: none;
+    color: #551919;
+    border-radius: 10px;
+}
+.botao-branco:hover {
+    background-color: #b3b3b3;
+}
