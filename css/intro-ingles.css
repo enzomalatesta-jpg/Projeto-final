@@ -35,6 +35,7 @@ header p {
     background-color: #f8f4f5;
     padding: 12px ;
     border-radius: 5px;
+    justify-content: space-around
 }
 
 #menu a {
@@ -50,32 +51,33 @@ header p {
 }
 
 main {
-    width: 85%;
+    width: 70%;
     max-width: 1100px;
-    margin: 30px auto;
+    margin: 30px;
+   margin-left: 250px;
+   text-align: center;
 }
 
-section {
+main section {
     background-color: white;
     padding: 25px;
     margin-bottom: 20px;
-    border-radius: 5px;
+    border-radius: 30px;
 }
 
-section h2 {
+main section h2 {
     color: #ac0000;
     margin-bottom: 15px;
     font-size: 25px;
 }
 
-section p {
+main section p {
     font-size: 16px;
-    margin-bottom: 10px;
+    margin-bottom: 20px;
 }
 
 .botao {
-    display: block;
-    width: fit-content;
+    max-width: 500px;
     background-color: #ac0000;
     color: white;
     text-decoration: none;
