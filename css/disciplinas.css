@@ -160,7 +160,7 @@ header section {
     justify-content: left;
     flex-wrap: wrap;
     gap: 24px;
-    margin-bottom: 40px;
+    margin-bottom: 50px;
 }
 
 .card-destaque {
@@ -194,30 +194,6 @@ header section {
 
 .acoes-card {
     margin-top: 8px;
-}
-
-/* ================= FAIXA DE AVISO ================= */
-.faixa-aviso {
-    background-color: #ffe0e0;
-    border-radius: 16px;
-    padding-top: 22px;
-    padding-bottom: 22px;
-    padding-right: 26px;
-    padding-left: 26px;
-    margin-bottom: 40px;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-}
-
-.faixa-aviso h4 {
-    color: #691717;
-    font-size: 18px;
-}
-
-.faixa-aviso p {
-    color: #4a3535;
-    font-size: 15px;
 }
 
 /* ================= CARDS DAS OUTRAS EQUIPES ================= */
