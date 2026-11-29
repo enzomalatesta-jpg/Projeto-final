@@ -3,38 +3,89 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Disciplinas</title>
+    <title>Disciplinas · Portal Educacional</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../css/disciplinas.css">
 </head>
 <body>
     <header>
-        <h1>Portal</h1>
+        <h1><a href="../index.html">Portal</a></h1>
         <section>
-            <a class="botao-tranparente" href="../"><b>Início</b></a>
-            <a class="botao-branco" href="disciplinas.html"><b>Disciplinas</b></a>
-            <a class="botao-tranparente"  href=""><b>Notícias</b></a>
+            <a class="botao-transparente" href="../index.html"><strong>Início</strong></a>
+            <a class="botao-branco" href="disciplinas.html"><strong>Disciplinas</strong></a>
+            <a class="botao-transparente" href="noticias.html"><strong>Notícias</strong></a>
+            <a class="botao-transparente" href="sobre.html"><strong>Sobre</strong></a>
         </section>
     </header>
 
-    <main>
-        <section id="sec-opcoes">
-            <a class="btn-materias" href="intro-ingles.html">
-                <h3>Inglês</h3>
-                <p>→</p>
-            </a>
-            <a class="btn-materias" href="intro-matematica.html">
-                <h3>Matemática</h3>
-                <p>→</p>
-            </a>
+    <main class="container">
+        <section class="banner-pagina">
+            <h2>Escolha uma disciplina</h2>
+            <p>Acesse os mini-sites de Matemática e Inglês para explorar vídeos autorais, quizzes, carreiras, estágios e dicas de estudo, ou navegue pelos portais das outras equipes da turma.</p>
         </section>
 
-        <section id="lado-titulo">
-            <h2 id="titulo-disciplinas"><span class="linha">Dis</span>ciplinas</h2>
-            <hr>
+        <h3 class="titulo-secao">Disciplinas da nossa equipe</h3>
+        <section class="lista-cards">
+            <article class="card-destaque">
+                <h3>Matemática</h3>
+                <p>Explore explicações de conceitos, resoluções de vestibulares, quiz interativo e siga para carreiras, estágios e dicas ligadas à Matemática.</p>
+                <section class="acoes-card">
+                    <a class="botao-vinho" href="intro-matematica.html">Entrar em Matemática</a>
+                </section>
+            </article>
+
+            <article class="card-destaque">
+                <h3>Inglês</h3>
+                <p>Aprimore leitura para o ENEM, inglês técnico para o SENAI, assista aos vídeos autorais e acesse carreiras, estágios e dicas voltados ao idioma.</p>
+                <section class="acoes-card">
+                    <a class="botao-vinho" href="intro-ingles.html">Entrar em Inglês</a>
+                </section>
+            </article>
+        </section>
+
+
+        <h3 class="titulo-secao">Portais das outras equipes SESI/SENAI</h3>
+        <section class="lista-cards">
+            <!-- Substitua os links (#) pelos endereços publicados das demais 4 equipes -->
+            <article class="card-branco">
+                <h4>Português e História</h4>
+                <p>Mini-sites de redação, literatura, gramática e acontecimentos históricos desenvolvidos pela turma.</p>
+                <a class="botao-outline" href="#" target="_blank" rel="noopener">Acessar portal da equipe</a>
+            </article>
+
+            <article class="card-branco">
+                <h4>Geografia e Sociologia</h4>
+                <p>Conteúdos sobre geopolítica, meio ambiente, sociedade e atualidades para vestibulares.</p>
+                <a class="botao-outline" href="#" target="_blank" rel="noopener">Acessar portal da equipe</a>
+            </article>
+
+            <article class="card-branco">
+                <h4>Biologia e Química</h4>
+                <p>Estudos de ciências da natureza, experimentos, reações químicas e genética no Ensino Médio.</p>
+                <a class="botao-outline" href="#" target="_blank" rel="noopener">Acessar portal da equipe</a>
+            </article>
+
+            <article class="card-branco">
+                <h4>Física e Filosofia</h4>
+                <p>Mecânica, eletricidade, pensamento crítico e reflexões filosóficas aplicadas ao cotidiano.</p>
+                <a class="botao-outline" href="#" target="_blank" rel="noopener">Acessar portal da equipe</a>
+            </article>
         </section>
     </main>
+
+    <footer>
+        <section>
+            <strong>Portal Educacional SESI/SENAI Valinhos</strong>
+            <p>Central de Disciplinas · Conectando todas as equipes da turma</p>
+        </section>
+        <section id="opcoes-footer">
+            <a href="../index.html">Início</a>
+            <a href="disciplinas.html">Disciplinas</a>
+            <a href="noticias.html">Notícias</a>
+            <a href="sobre.html">Sobre</a>
+        </section>
+    </footer>
 </body>
 </html>
