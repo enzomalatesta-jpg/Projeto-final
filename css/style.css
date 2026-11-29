@@ -2,133 +2,414 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family:  'Plus Jakarta Sans', sans-serif;
+    font-family: 'Plus Jakarta Sans', sans-serif;
 }
 
+body {
+    background-color: #f8f9fa;
+    color: #2b2b2b;
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Animação de entrada da página */
+@keyframes surgir {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+/* ================= CABEÇALHO ================= */
 header {
-    background-color: #ac0000;
-    color: white;
+    background-color: #992222;
+    color: #ffffff;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    padding-right: 40px;
+    padding-left: 40px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 10px;
-    padding-right: 50px;
-    padding-left: 50px;
+    flex-wrap: wrap;
+    gap: 16px;
 }
 
-header a {
+header h1 {
+    font-size: 26px;
+    font-weight: 800;
+}
+
+header h1 a {
+    color: #ffffff;
     text-decoration: none;
-    color: white;
 }
 
-header section {
+header nav {
     display: flex;
-    align-items: center;
-    gap: 20px;
+    flex-wrap: wrap;
+    gap: 12px;
 }
 
-#main1 {
-    padding-right: 20%;
-    padding-left: 20%;
-    background-color: #f8f9fa;
-    padding-top: 30px;
+/* ================= BOTÕES ================= */
+.botao-branco, .botao-transparente, .botao-vinho, .botao-outline {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 18px;
+    padding-left: 18px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-size: 15px;
 }
+
+.botao-branco {
+    background-color: #ffffff;
+    color: #691717;
+}
+
+.botao-branco:hover {
+    background-color: #f0e4e4;
+}
+
+.botao-transparente {
+    color: #ffffff;
+}
+
+.botao-transparente:hover {
+    background-color: #ffffff;
+    color: #691717;
+}
+
+.botao-vinho {
+    background-color: #992222;
+    color: #ffffff;
+}
+
+.botao-vinho:hover {
+    background-color: #691717;
+}
+
+.botao-outline {
+    color: #992222;
+    border: 2px solid #992222;
+    font-size: 14px;
+    align-self: flex-start;
+}
+
+.botao-outline:hover {
+    background-color: #992222;
+    color: #ffffff;
+}
+
+/* ================= ESTRUTURA GERAL ================= */
+
+.container {
+    max-width: 1120px;
+    margin: auto;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    padding-right: 24px;
+    padding-left: 24px;
+    animation: surgir 0.5s ease;
+}
+
+.titulo-secao {
+    font-size: 26px;
+    color: #2b2b2b;
+    margin-bottom: 12px;
+}
+
+.cabecalho-secao {
+    margin-bottom: 24px;
+    max-width: 680px;
+}
+
+.subtitulo-secao {
+    font-size: 16px;
+    color: #555555;
+}
+
+.tag-categoria {
+    background-color: #ffe0e0;
+    color: #691717;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    padding-right: 12px;
+    padding-left: 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+/* ================= SEÇÃO 1: INTRO ================= */
 #intro {
-    background: linear-gradient(135deg, #ac0000, #780000 70%);
-    color: #fff;
-    padding: 30px;
-    margin-bottom: 50px;
+    background: linear-gradient(135deg, #992222, #691717);
+    color: #ffffff;
+    padding: 40px;
+    margin-bottom: 48px;
+    border-radius: 20px;
     display: flex;
     align-items: center;
-    gap: 25px;
-    border-radius: 20px;
-}   
-
-#intro img {
-    width: 300px;
-    border-radius: 20px;
+    justify-content: space-between;
+    gap: 32px;
 }
 
 #intro article {
     display: flex;
     flex-direction: column;
-    gap: 40px;
-    align-items:flex-start;
+    align-items: flex-start;
+    gap: 20px;
+    flex: 1;
 }
+
 #intro h2 {
-    font-size: 60px;
+    font-size: 42px;
 }
 
-#vantagens h3 {
-    font-size: 25px;
+#intro p {
+    font-size: 18px;
+    opacity: 0.9;
 }
-#vantagens section {
+
+#intro img {
+    width: 300px;
+    max-width: 100%;
+    border-radius: 16px;
+}
+
+/* ================= SEÇÃO 2: VANTAGENS ================= */
+#vantagens {
+    margin-bottom: 48px;
+}
+
+.lista-cards {
     display: flex;
-    gap: 30px;
-    padding-top: 40px;
-    padding-bottom: 40px;
-    text-align: center;
+    flex-direction: row;
+    gap: 24px;
+    margin-top: 20px;
 }
 
-#vantagens section article{
-    border-radius: 20px;
-    background-color: #ac000018;
-    padding: 20px;
+.card-rosa {
+    min-width: 260px;
+    background-color: #ffe0e0;
+    border-radius: 18px;
+    padding-top: 28px;
+    padding-bottom: 28px;
+    padding-right: 24px;
+    padding-left: 24px;
+    text-align: center;
     display: flex;
     flex-direction: column;
-    gap: 15px;
+    gap: 12px;
+    transition: transform 0.3s;
 }
 
-#materias {
-    background-color: #551919;
-    color: #fff;
-    text-align: center;
-    padding-top: 30px;
-    padding-bottom: 1px;
-    margin-top: 40px;
+.card-rosa:hover {
+    transform: translateY(-5px);
 }
 
-#materias h3 {
-    font-size: 35px;
+.card-rosa h4 {
+    font-size: 20px;
+    color: #691717;
 }
 
-#materias section {
+.card-rosa p {
+    font-size: 15px;
+    color: #4a3535;
+}
+
+/* ================= SEÇÃO 3: MATÉRIAS ================= */
+.grade-disciplinas {
     display: flex;
-    justify-content: center;
-    gap: 100px;
-    margin: 50px;
+    flex-direction: row;
+    justify-content: space-around;
+    gap: 24px;
 }
 
-.opcao-materia {
+.card-disciplina {
+    min-width: 300px;
+    background-color: #ffffff;
+    border: 1px solid #e6d8d8;
+    border-radius: 16px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    transition: transform 0.3s;
+}
+
+.card-disciplina:hover {
+    transform: translateY(-4px);
+}
+
+.card-disciplina h4 {
+    font-size: 24px;
+    color: #2b2b2b;
+}
+
+.lista-topicos {
+    border-radius: 12px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.lista-topicos p {
+    font-size: 14px;
+    color: #3d2c2c;
+    font-weight: 600;
+}
+
+/* ================= SEÇÃO 4: PRÓXIMOS PASSOS ================= */
+#caminhos {
+    background-color: #f3ecec;
+    border-top: 1px solid #e6d8d8;
+    border-bottom: 1px solid #e6d8d8;
+    padding-top: 48px;
+    padding-bottom: 48px;
+    padding-right: 24px;
+    padding-left: 24px;
+}
+
+.caminhos-conteudo {
+    max-width: 1120px;
+    margin: 0 auto;
+}
+
+.lista-caminhos {
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.card-caminho {
+    min-width: 220px;
     text-decoration: none;
-    color: #fff;
-    background-color:#551919;
-    border: 2px solid #fff;
-    padding: 40px;
+    background-color: #ffffff;
+    border: 1px solid #e5d5d5;
+    border-radius: 16px;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: border-color 0.3s, transform 0.3s;
+}
+
+.card-caminho:hover {
+    border-color: #992222;
+    transform: translateY(-4px);
+}
+
+.card-caminho h4 {
+    font-size: 20px;
+    color: #2b2b2b;
+}
+
+.card-caminho p {
+    font-size: 14px;
+    color: #555555;
+}
+
+/* ================= SEÇÃO 5: SOBRE O PROJETO ================= */
+#sobre-projeto {
+    background-color: #ffffff;
+    border: 1px solid #e6d8d8;
     border-radius: 20px;
-    width: 180px;
-}
-.opcao-materia:hover {
-    background-color: #fff;
-    color: #551919;
-}
-.botao-branco {
-    background-color: #fff;
-    padding: 10px;
-    text-decoration: none;
-    color: #551919;
-    border-radius: 10px;
-}
-.botao-branco:hover {
-    background-color: #b3b3b3;
+    padding: 36px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 32px;
 }
 
-.botao-tranparente {
-    padding: 10px;
+.sobre-texto {
+    flex: 1;
+    min-width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
 }
-.botao-tranparente:hover {
-    background-color: #fff;
+
+.sobre-texto h3 {
+    font-size: 26px;
+    line-height: 1.3;
+    color: #2b2b2b;
+}
+
+.sobre-texto p {
+    font-size: 16px;
+    color: #4f4f4f;
+}
+
+.sobre-destaques {
+    flex: 1;
+    min-width: 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.item-destaque {
+    background-color: #faf6f6;
+    border-radius: 12px;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    padding-right: 20px;
+    padding-left: 20px;
+}
+
+.item-destaque strong {
+    font-size: 18px;
+    color: #691717;
+}
+
+.item-destaque p {
+    font-size: 14px;
+    color: #554848;
+}
+
+/* ================= RODAPÉ ================= */
+footer {
+    background-color: #4a1111;
+    color: #ffffff;
+    padding-top: 32px;
+    padding-bottom: 32px;
+    padding-right: 24px;
+    padding-left: 24px;
+    margin-top: auto;
+}
+
+.footer-conteudo {
+    max-width: 1120px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-info p {
+    font-size: 14px;
+    opacity: 0.85;
+    margin-top: 4px;
+}
+
+footer nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+footer a {
+    color: #ffe0e0;
     text-decoration: none;
-    color: #551919;
-    border-radius: 10px;
+    font-size: 14px;
 }
+

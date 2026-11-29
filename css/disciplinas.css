@@ -2,114 +2,273 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family:  'Plus Jakarta Sans', sans-serif;
+    font-family: 'Plus Jakarta Sans', sans-serif;
 }
 
 body {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
+    background-color: #f8f9fa;
+    color: #2b2b2b;
 }
 
+/* Animação de entrada da página */
+@keyframes surgir {
+    0% {
+        opacity: 0;
+    }
+    100% {
+        opacity: 1;
+    }
+}
+
+/* ================= CABEÇALHO ================= */
 header {
-    background-color: #ac0000;
-    color: white;
+    background-color: #992222;
+    color: #ffffff;
+    padding-top: 16px;
+    padding-bottom: 16px;
+    padding-right: 40px;
+    padding-left: 40px;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 10px;
-    padding-right: 50px;
-    padding-left: 50px;
+    flex-wrap: wrap;
+    gap: 16px;
 }
 
-header a {
+header h1 {
+    font-size: 26px;
+}
+
+header h1 a {
+    color: #ffffff;
     text-decoration: none;
-    color: white;
 }
 
 header section {
     display: flex;
-    align-items: center;
-    gap: 20px;
-}
-/* Conteúdo Principal */
-main {
-    flex: 1;
-    background: linear-gradient(180deg, #ac0000, #7a0000 1%);
-    display: flex;
-    align-items: center;
-    justify-content: space-around;
-    padding: 40px 60px;
-    gap: 40px;
+    flex-wrap: wrap;
+    gap: 12px;
 }
 
-/* Cards das Matérias */
-#sec-opcoes {
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
-    width: 100%;
-    max-width: 360px;
-}
-
-.btn-materias {
-    background-color: #ffffff;
-    color: #7a0000;
-    text-decoration: none;
-    font-size: 22px;
-    padding: 24px 28px;
-    border-radius: 16px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    box-shadow: 0 12px 30px rgba(85, 25, 25, 0.12);
-}
-
-
-.btn-materias:hover {
-    background-color: #ac0000;
-    color: #ffffff;
-}
-
-
-/* Título Principal */
-#lado-titulo {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 15px;
-}
-
-#titulo-disciplinas {
-    font-size: 70px;
-    color: #ffffff;
-    letter-spacing: -0.03em;
-    position: relative;
-}
-
-#lado-titulo hr {
-    width: 120px;
-    height: 2px;
-    background-color: #fff;
-}
-
-.botao-tranparente {
-    padding: 10px;
-}
-.botao-tranparente:hover {
-    background-color: #fff;
-    text-decoration: none;
-    color: #551919;
+/* ================= BOTÕES ================= */
+.botao-branco, .botao-transparente, .botao-vinho, .botao-outline {
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 18px;
+    padding-left: 18px;
     border-radius: 10px;
+    text-decoration: none;
+    font-size: 15px;
+    transition: background-color 0.3s, color 0.3s;
 }
 
 .botao-branco {
-    background-color: #fff;
-    padding: 10px;
-    text-decoration: none;
-    color: #551919;
-    border-radius: 10px;
+    background-color: #ffffff;
+    color: #691717;
 }
+
 .botao-branco:hover {
-    background-color: #b3b3b3;
+    background-color: #f0e4e4;
+}
+
+.botao-transparente {
+    color: #ffffff;
+}
+
+.botao-transparente:hover {
+    background-color: #ffffff;
+    color: #691717;
+}
+
+.botao-vinho {
+    background-color: #992222;
+    color: #ffffff;
+}
+
+.botao-vinho:hover {
+    background-color: #691717;
+}
+
+.botao-outline {
+    color: #992222;
+    border: 2px solid #992222;
+    font-size: 14px;
+    align-self: flex-start;
+}
+
+.botao-outline:hover {
+    background-color: #992222;
+    color: #ffffff;
+}
+
+/* ================= ESTRUTURA GERAL ================= */
+.container {
+    max-width: 1120px;
+    width: 100%;
+    margin: auto;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    padding-right: 24px;
+    padding-left: 24px;
+    animation: surgir 0.5s ease;
+}
+
+.titulo-secao {
+    font-size: 26px;
+    color: #2b2b2b;
+    margin-bottom: 20px;
+}
+
+.tag-categoria {
+    background-color: #ffe0e0;
+    color: #691717;
+    padding-top: 4px;
+    padding-bottom: 4px;
+    padding-right: 12px;
+    padding-left: 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    align-self: flex-start;
+}
+
+/* ================= BANNER DA PÁGINA ================= */
+.banner-pagina {
+    background: linear-gradient(135deg, #992222, #691717);
+    color: #ffffff;
+    padding: 36px;
+    border-radius: 20px;
+    margin-bottom: 36px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.banner-pagina h2 {
+    font-size: 36px;
+}
+
+.banner-pagina p {
+    font-size: 17px;
+    opacity: 0.9;
+    max-width: 760px;
+}
+
+/* ================= CARDS DAS DISCIPLINAS ================= */
+.lista-cards {
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-bottom: 50px;
+}
+
+.card-destaque {
+
+    width: 400px;
+    background-color: #ffffff;
+    border: 2px solid #e6d8d8;
+    border-radius: 20px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 16px;
+    transition: border-color 0.3s, transform 0.3s;
+}
+
+.card-destaque:hover {
+    border-color: #992222;
+    transform: translateY(-4px);
+}
+
+.card-destaque h3 {
+    font-size: 26px;
+    color: #691717;
+}
+
+.card-destaque p {
+    font-size: 16px;
+    color: #444444;
+}
+
+.acoes-card {
+    margin-top: 8px;
+}
+
+/* ================= CARDS DAS OUTRAS EQUIPES ================= */
+.card-branco {
+    width: 320px;
+    max-width: 320px;
+    background-color: #ffffff;
+    border: 1px solid #e6d8d8;
+    border-radius: 18px;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 14px;
+    transition: border-color 0.3s, transform 0.3s;
+}
+
+.card-branco:hover {
+    border-color: #992222;
+    transform: translateY(-4px);
+}
+
+.card-branco h4 {
+    font-size: 20px;
+    color: #691717;
+}
+
+.card-branco p {
+    font-size: 15px;
+    color: #4d4d4d;
+}
+
+/* ================= RODAPÉ ================= */
+footer {
+    background-color: #4a1111;
+    color: #ffffff;
+    padding-top: 32px;
+    padding-bottom: 32px;
+    padding-right: 40px;
+    padding-left: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-top: auto;
+}
+
+footer section {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+footer p {
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+footer section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+footer a {
+    color: #ffe0e0;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+#opcoes-footer {
+    display:flex;
+    flex-direction: row;
 }
