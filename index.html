@@ -1,57 +1,160 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Educacional · Matemática e Inglês</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
-    <title>Portal educacional</title>
 </head>
 <body>
     <header>
-        <h1>Portal</h1>
-        <section>
-            <a class="botao-branco" href=""><b>Início</b></a>
-            <a class="botao-tranparente" href="pages/disciplinas.html"><b>Disciplinas</b></a>
-            <a class="botao-tranparente"  href=""><b>Notícias</b></a>
-        </section>
+        <h1><a href="index.html">Portal</a></h1>
+        <nav aria-label="Navegação principal">
+            <a class="botao-branco" href="index.html">Início</a>
+            <a class="botao-transparente" href="pages/disciplinas.html">Disciplinas</a>
+            <a class="botao-transparente" href="pages/noticias.html">Notícias</a>
+            <a class="botao-transparente" href="pages/sobre.html">Sobre</a>
+        </nav>
     </header>
-    <main>
-        <section id="main1">
 
-        
+    <main>
+        <section class="container">
             <section id="intro">
                 <article>
                     <h2>Estude matemática e inglês do seu jeito</h2>
-                    <p>Notícias, dicas de estudo e apoio para seu futuro</p>
-                    <a class="botao-branco" href=""><b>Ver disciplinas</b></a>
+                    <p>Notícias, dicas de estudo e apoio para seu futuro no Ensino Médio SESI/SENAI.</p>
+                    <a class="botao-branco" href="pages/disciplinas.html">Ver disciplinas</a>
                 </article>
-                <img src="assets/img/livros.png" alt="Imagem de livro">
+                <img src="assets/img/imagemIntro.png" alt="Ilustração de uma pilha de livros didáticos com óculos de leitura em cima">
             </section>
+
             <section id="vantagens">
-                <h3>O que oferecemos:</h3>
-                <section>
-                    <article>
+                <h3 class="titulo-secao">O que oferecemos:</h3>
+                <section class="lista-cards">
+                    <article class="card-rosa">
                         <h4>Ajuda para estudo</h4>
-                        <p>Vídeos e dicas para te ajudar a compreender os conteúdos</p>
+                        <p>Vídeos autorais, quizzes e dicas organizadas dentro de cada disciplina.</p>
                     </article>
-                    <article>
+
+                    <article class="card-rosa">
                         <h4>Direcionamento</h4>
-                        <p>Ajudamos você a escolher uma carreira e um caminho</p>
+                        <p>Escolha uma matéria em Disciplinas para explorar carreiras e oportunidades de estágio.</p>
                     </article>
-                    <article>
+
+                    <article class="card-rosa">
                         <h4>Notícias</h4>
-                        <p>Aqui você pode encontrar notícias sobre as matérias de inglês e matemática</p>
+                        <p>Aqui você encontra 25 notícias selecionadas sobre matemática, inglês e tecnologia.</p>
                     </article>
                 </section>
-                
+            </section>
+
+            <section id="materias-detalhe">
+                <article class="cabecalho-secao">
+                    <h3 class="titulo-secao">O que você encontra em cada matéria</h3>
+                    <p class="subtitulo-secao">Conteúdos organizados para revisar conceitos essenciais, praticar questões de vestibular e enxergar a aplicação no dia a dia.</p>
+                </article>
+
+                <section class="grade-disciplinas">
+                    <article class="card-disciplina">
+                        <h4>Matemática</h4>
+                        <section class="lista-topicos">
+                            <p>• Vídeos autorais com passo a passo de resolução</p>
+                            <p>• Quizzes rápidos para testar seus conhecimentos</p>
+                            <p>• Aplicações práticas na área técnica e profissional</p>
+                        </section>
+                        <a class="botao-outline" href="pages/disciplinas.html">Estudar Matemática</a>
+                    </article>
+
+                    <article class="card-disciplina">
+                        <h4>Inglês</h4>
+                        <section class="lista-topicos">
+                            <p>• Vídeos explicando estruturas e leitura estratégica</p>
+                            <p>• Questões comentadas no estilo dos vestibulares</p>
+                            <p>• Inglês no cotidiano, tecnologia e carreiras</p>
+                        </section>
+                        <a class="botao-outline" href="pages/disciplinas.html">Estudar Inglês</a>
+                    </article>
+                </section>
             </section>
         </section>
-        <section id="materias">
-            <h3>Acesse agora uma das disiplinas</h3>
-            <section>
-                    <a class="opcao-materia" href="pages/intro-matematica.html"><b>Matemática</b></a>
-                    <a class="opcao-materia" href="pages/intro-ingles.html"><b>Inglês</b></a>
+
+        <section id="caminhos">
+            <section class="caminhos-conteudo">
+                <article class="cabecalho-secao">
+                    <h3 class="titulo-secao">Próximos passos para sua formação</h3>
+                    <p class="subtitulo-secao">Além das aulas, o portal reúne orientações sobre o mercado de trabalho, cursos técnicos e preparação acadêmica.</p>
+                </article>
+
+                <section class="lista-caminhos">
+                    <article class="card-caminho" href="pages/carreiras.html">
+                        <h4>Carreiras</h4>
+                        <p>Descubra profissões e áreas ligadas aos cursos técnicos do SENAI Valinhos.</p>
+                    </article>
+
+                    <article class="card-caminho" href="pages/estagio.html">
+                        <h4>Estágio</h4>
+                        <p>Veja informações, requisitos e caminhos para conquistar oportunidades de estágio.</p>
+                    </article>
+
+                    <article class="card-caminho" href="pages/dicas.html">
+                        <h4>Dicas e Vestibulares</h4>
+                        <p>Acesse métodos de estudo, organização de rotina e conteúdos complementares.</p>
+                    </article>
+
+                    <article class="card-caminho" href="pages/noticias.html">
+                        <h4>Notícias</h4>
+                        <p>Acompanhe 25 matérias selecionadas sobre educação, tecnologia, matemática e inglês.</p>
+                    </article>
+                </section>
+            </section>
+        </section>
+
+        <section class="container">
+            <section id="sobre-projeto">
+                <article class="sobre-texto">
+                    <h3>Um portal construído por estudantes para facilitar sua jornada</h3>
+                    <p>Este projeto integra o curso de Desenvolvimento de Sistemas e faz parte da rede de portais do Ensino Médio. Nossa equipe reuniu conteúdos de Matemática e Inglês em um ambiente simples, acessível e conectado com as outras disciplinas da turma.</p>
+                    <a class="botao-vinho" href="pages/sobre.html">Conhecer nossa equipe</a>
+                </article>
+
+                <section class="sobre-destaques">
+                    <article class="item-destaque">
+                        <strong>2 Disciplinas</strong>
+                        <p>Matemática e Inglês integradas ao portal central da turma.</p>
+                    </article>
+
+                    <article class="item-destaque">
+                        <strong>3 Vídeos autorais</strong>
+                        <p>Conceitos, resolução de vestibular e aplicações na carreira.</p>
+                    </article>
+
+                    <article class="item-destaque">
+                        <strong>25 Notícias</strong>
+                        <p>Artigos selecionados com páginas completas de leitura.</p>
+                    </article>
+                </section>
             </section>
         </section>
     </main>
+
+    <footer>
+        <section class="footer-conteudo">
+            <article class="footer-info">
+                <strong>Portal Educacional SESI/SENAI Valinhos</strong>
+                <p>Projeto de Desenvolvimento de Sistemas · Equipe de Matemática e Inglês</p>
+            </article>
+            <nav aria-label="Links do rodapé">
+                <a href="index.html">Início</a>
+                <a href="pages/disciplinas.html">Disciplinas</a>
+                <a href="pages/noticias.html">Notícias</a>
+                <a href="pages/sobre.html">Sobre</a>
+            </nav>
+        </section>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
 </body>
 </html>
