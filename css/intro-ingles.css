@@ -27,11 +27,13 @@ header p {
 }
 
 #menu {
+     display: flex;
     text-align: center;
     margin-top: 25px;
     background-color: white;
     padding: 12px;
     border-radius: 8px;
+    justify-content: space-around;
 }
 
 #menu a {
@@ -40,12 +42,14 @@ header p {
     text-decoration: none;
     padding: 9px;
     border-radius: 5px;
+  margin-left: 10px;
 }
 
 #menu a:hover {
     background-color: #900000;
     color: white;
 }
+
 
 main {
     width: 90%;
