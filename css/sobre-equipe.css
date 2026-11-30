@@ -148,13 +148,14 @@ header nav {
 /* ================= SEÇÃO 1: DIVISÃO DA EQUIPE ================= */
 .grade-trio {
     display: flex;
-    flex-direction: row;
+    flex-direction: column;
     justify-content: space-around;
     gap: 24px;
 }
 
 .card-trio {
     min-width: 300px;
+    width: 400px;
     background-color: #ffffff;
     border: 1px solid #e6d8d8;
     border-radius: 16px;
@@ -171,6 +172,11 @@ header nav {
 .card-trio h4 {
     font-size: 24px;
     color: #2b2b2b;
+}
+
+.trio {
+    display: flex;
+    gap: 20px;
 }
 
 .lista-topicos {
