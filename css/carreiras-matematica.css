@@ -1,0 +1,185 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background-color: #900000;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 17px;
+}
+
+#menu {
+    display: flex;
+    text-align: center;
+    margin-top: 25px;
+    background-color: white;
+    padding: 12px;
+    border-radius: 8px;
+    justify-content: space-around;
+}
+
+#menu a {
+    display: inline-block;
+    color: #900000;
+    text-decoration: none;
+    padding: 9px;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+
+#menu a:hover {
+    background-color: #900000;
+    color: white;
+}
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 35px auto;
+}
+
+main section {
+    background-color: white;
+    padding: 35px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+}
+
+main section h2 {
+    color: #900000;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+main section p {
+    font-size: 16px;
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+#conteudo {
+    background-color: #900000;
+    color: white;
+    padding: 50px;
+}
+
+#conteudo h2 {
+    color: white;
+    font-size: 32px;
+}
+
+#conteudo p {
+    color: white;
+    font-size: 17px;
+}
+
+#carreiras {
+    text-align: center;
+}
+
+#container-areas {
+    background-color: #f4f4f4;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.areas {
+    background-color: white;
+    padding: 22px;
+    margin-bottom: 0;
+    border-radius: 9px;
+    border-bottom: 4px solid #900000;
+}
+
+.areas:hover {
+    background-color: #fff0f0;
+}
+
+.areas h2 {
+    color: #900000;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.areas p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+#importancia,
+#estagio,
+#sobre {
+    background-color: white;
+    padding: 35px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+}
+
+#importancia h2,
+#estagio h2,
+#sobre h2 {
+    color: #900000;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+#importancia p,
+#estagio p,
+#sobre p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+#sobre {
+    background-color: #900000;
+    color: white;
+    text-align: center;
+}
+
+#sobre h2 {
+    color: white;
+}
+
+#sobre p {
+    color: white;
+
+}
+
+footer {
+    background-color: #600000;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+footer h3 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+footer p {
+    font-size: 14px;
+    margin-bottom: 5px;
+}

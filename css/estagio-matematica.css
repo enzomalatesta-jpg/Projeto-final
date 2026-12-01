@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: arial, 'plus-jakarta-sans', sans-serif;
+    background-color: #f5f5f5;
+    color: #333333;
+}
+
+header {
+    background-color: #ac0000;
+    color: #ffffff;
+    text-align: center;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 35px;
+    margin: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+#menu {
+    width: 100%;
+    margin: 30px;
+    background-color: #f8f4f5;
+    padding: 15px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+#menu a {
+    color: #7e2828;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+#menu a:hover {
+    text-decoration: underline;
+}
+
+main {
+    color: #333333;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 80px;
+    padding-right: 80px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+#destaque-estagio {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.texto-destaque {
+    width: 52%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+#destaque-estagio img {
+    width: 450px;
+    height: 255px;
+    border-radius: 14px;
+}
+
+#painel-vagas {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.coluna-info {
+    width: 32%;
+    background-color: #ac0000;
+    color: #ffffff;
+    padding: 30px;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.coluna-info h2 {
+    color: #ffffff;
+}
+
+#lista-estagios {
+    width: 66%;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.linha-estagio {
+    background-color: #f8f4f5;
+    padding: 18px;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.linha-estagio h2 {
+    width: 38%;
+    font-size: 18px;
+    color: #ac0000;
+}
+
+.linha-estagio p {
+    width: 60%;
+    padding: 2px;
+}
+
+h2 {
+    color: #ac0000;
+}
