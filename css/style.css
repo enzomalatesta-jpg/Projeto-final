@@ -43,6 +43,7 @@ header h1 a {
     border-radius: 20px;
     display: flex;
     align-items: center;
+    justify-content: space-around;
     gap: 30px;
 }
 
