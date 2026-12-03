@@ -99,17 +99,19 @@ main section p {
 #container-areas {
     background-color: #f4f4f4;
     padding: 0;
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    display: flex;
     gap: 20px;
+    flex-wrap: wrap;
 }
 
 .areas {
-    background-color: white;
+   background-color: white;
     padding: 22px;
     margin-bottom: 0;
     border-radius: 9px;
     border-bottom: 4px solid #900000;
+    width: 250px;
+    box-sizing: border-box;
 }
 
 .areas:hover {

@@ -53,8 +53,10 @@ header p {
 
 main {
     width: 90%;
-    max-width: 1100px;
-    margin: 35px auto;
+    margin-top: 35px;
+    margin-bottom: 35px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 main section {
@@ -76,8 +78,6 @@ main section p {
     line-height: 1.6;
 }
 
-/* ETIQUETAS */
-
 .etiqueta {
     display: inline-block;
     background-color: #ffe5e5;
@@ -87,8 +87,6 @@ main section p {
     font-size: 11px;
     margin-bottom: 12px;
 }
-
-/* DESTAQUE INICIAL */
 
 .destaque {
     background-color: #900000;
