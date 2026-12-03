@@ -189,11 +189,6 @@ main section p {
     background-color: #eeeeee;
 }
 
-#quiz-ingles {
-    margin-left: 200px;
-    margin-right: 200px;
-}
-
 .titulo-quiz {
     text-align: center;
     margin-bottom: 20px;
@@ -214,7 +209,7 @@ main section p {
 .alternativa-label {
     display: flex;
     align-items: center;
-    gap: 10px;
+    
     padding: 10px;
     border-radius: 6px;
 }
