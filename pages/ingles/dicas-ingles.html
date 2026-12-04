@@ -4,6 +4,7 @@
 <head>
      <meta charset="UTF-8">
     <link rel="stylesheet" href="../../css/dicas-ingles.css">
+    <script src="../../js/quiz-ingles.js" defer></script>
     <title>Portal educacional - Dicas de inglês</title>
 </head>
 
@@ -196,11 +197,175 @@
             </section>
         </section>
 
-        <section class="final">
+        <section id="pratica" class="secao-cards">
+            <article class="titulo-secao">
+                <h2>Atividades para praticar inglês</h2>
+                <p>Combine as quatro habilidades para evoluir de forma completa.</p>
+            </article>
+
+            <section class="grade-cards">
+                <article class="card">
+                    <h3>Listening • Escuta</h3>
+                    <p>Ouça músicas, vídeos e trechos curtos tentando captar a ideia principal.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Speaking • Conversação</h3>
+                    <p>Leia frases em voz alta e treine a pronúncia de palavras novas.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Reading • Leitura</h3>
+                    <p>Leia textos curtos, notícias e conteúdos simples aumentando a dificuldade aos poucos.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Writing • Escrita</h3>
+                    <p>Escreva pequenas frases sobre o seu dia ou resumos do que você estudou.</p>
+                </article>
+            </section>
+        </section>
+
+        <section id="rotina" class="secao-cards">
+            <article class="titulo-secao">
+                <h2>Monte uma rotina leve de estudos</h2>
+                <p>Poucos minutos bem aproveitados todos os dias trazem ótimos resultados.</p>
+            </article>
+
+            <section class="grade-cards">
+                <article class="card">
+                    <h3>Manhã • Vocabulary</h3>
+                    <p>Veja 3 a 5 palavras novas e revise o que anotou nos dias anteriores.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Tarde • Listening</h3>
+                    <p>Assista a um vídeo curto ou ouça uma música prestando atenção nas expressões.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Noite • Reading & Writing</h3>
+                    <p>Leia um texto curto e escreva duas ou três frases usando o vocabulário do dia.</p>
+                </article>
+            </section>
+        </section>
+
+        <section id="erros" class="secao-cards">
+            <article class="titulo-secao">
+                <h2>Erros comuns ao estudar inglês</h2>
+                <p>Evite esses hábitos para acelerar o seu progresso.</p>
+            </article>
+
+            <section class="grade-cards">
+                <article class="card">
+                    <h3>Traduzir palavra por palavra</h3>
+                    <p>Busque entender o sentido geral da frase em vez de traduzir termo a termo.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Focar só na gramática</h3>
+                    <p>A gramática ajuda, mas leitura, escrita, escuta e fala precisam caminhar juntas.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Desistir nas primeiras dificuldades</h3>
+                    <p>Todo idioma exige tempo. Comemore cada pequeno avanço da sua caminhada.</p>
+                </article>
+            </section>
+        </section>
+
+        <section id="quiz-ingles">
+            <article class="titulo-quiz">
+                <h2>Quiz de Inglês (10 Perguntas)</h2>
+                <p>Teste seu vocabulário e compreensão com as palavras e dicas desta página.</p>
+            </article>
+
+            <form id="form-quiz-ingles">
+                <article class="questao-quiz">
+                    <h3>1. O que significa a palavra "Knowledge" em português?</h3>
+                    <label class="alternativa-label"><input type="radio" name="q1" value="a"> Conhecimento</label>
+                    <label class="alternativa-label"><input type="radio" name="q1" value="b"> Desafio</label>
+                    <label class="alternativa-label"><input type="radio" name="q1" value="c"> Melhoria</label>
+                </article>
+
+                <article class="questao-quiz">
+                    <h3>2. Qual palavra completa corretamente a frase: "Learning a new language is a big _______, but worth it"?</h3>
+                    <label class="alternativa-label"><input type="radio" name="q2" value="a"> challenge</label>
+                    <label class="alternativa-label"><input type="radio" name="q2" value="b"> improvement</label>
+                    <label class="alternativa-label"><input type="radio" name="q2" value="c"> knowledge</label>
+                </article>
+
+                <article class="questao-quiz">
+                    <h3>3. Qual das opções abaixo é um falso cognato (parece com português, mas significa outra coisa)?</h3>
+                    <label class="alternativa-label"><input type="radio" name="q3" value="a"> Opportunity</label>
+                    <label class="alternativa-label"><input type="radio" name="q3" value="b"> Push (empurrar, não "puxar")</label>
+                    <label class="alternativa-label"><input type="radio" name="q3" value="c"> Development</label>
+                </article>
+
+                <article class="questao-quiz">
+                    <h3>4. O que significa a expressão "Keep learning, keep growing"?</h3>
+                    <label class="alternativa-label"><input type="radio" name="q4" value="a"> Pare de estudar e descanse</label>
+                    <label class="alternativa-label"><input type="radio" name="q4" value="b"> Continue aprendendo, continue crescendo</label>
+                    <label class="alternativa-label"><input type="radio" name="q4" value="c"> Leia apenas livros difíceis</label>
+                </article>
+
+                <article class="questao-quiz">
+                    <h3>5. Qual habilidade do idioma corresponde a "Listening"?</h3>
+                    <label class="alternativa-label"><input type="radio" name="q5" value="a"> Escrita</label>
+                    <label class="alternativa-label"><input type="radio" name="q5" value="b"> Conversação</label>
+                    <label class="alternativa-label"><input type="radio" name="q5" value="c"> Escuta</label>
+                </article>
+
+                <article class="questao-quiz">
+                    <h3>6. Como se diz "Eu pratico inglês todos os dias" em inglês?</h3>
+                    <label class="alternativa-label"><input type="radio" name="q6" value="a"> I practice English every day.</label>
+                    <label class="alternativa-label"><input type="radio" name="q6" value="b"> I practicing English every day.</label>
+                    <label class="alternativa-label"><input type="radio" name="q6" value="c"> I am practice English every day.</label>
+                </article>
+
+                <article class="questao-quiz">
+                    <h3>7. O que significa "Improvement"?</h3>
+                    <label class="alternativa-label"><input type="radio" name="q7" value="a"> Desenvolvimento</label>
+                    <label class="alternativa-label"><input type="radio" name="q7" value="b"> Melhoria</label>
+                    <label class="alternativa-label"><input type="radio" name="q7" value="c"> Oportunidade</label>
+                </article>
+
+                <article class="questao-quiz">
+                    <h3>8. Na frase "I don't understand this word", o que a pessoa está dizendo?</h3>
+                    <label class="alternativa-label"><input type="radio" name="q8" value="a"> Eu já conheço essa palavra</label>
+                    <label class="alternativa-label"><input type="radio" name="q8" value="b"> Eu não entendo esta palavra</label>
+                    <label class="alternativa-label"><input type="radio" name="q8" value="c"> Eu escrevi esta palavra errado</label>
+                </article>
+
+                <article class="questao-quiz">
+                    <h3>9. Qual frase usa corretamente o verbo "to read" (ler)?</h3>
+                    <label class="alternativa-label"><input type="radio" name="q9" value="a"> She reads short articles at night.</label>
+                    <label class="alternativa-label"><input type="radio" name="q9" value="b"> She reades short articles at night.</label>
+                    <label class="alternativa-label"><input type="radio" name="q9" value="c"> She reading short articles at night.</label>
+                </article>
+
+                <article class="questao-quiz">
+                    <h3>10. O que significa "Small steps, big progress"?</h3>
+                    <label class="alternativa-label"><input type="radio" name="q10" value="a"> Passos grandes, pouco resultado</label>
+                    <label class="alternativa-label"><input type="radio" name="q10" value="b"> Pequenos passos, grande progresso</label>
+                    <label class="alternativa-label"><input type="radio" name="q10" value="c"> Estudar rápido sem revisar</label>
+                </article>
+
+                <section class="acoes-quiz">
+                    <button type="submit" class="botao">Verificar Respostas</button>
+                    <button type="button" id="btn-limpar-quiz" class="btn-secundario">Limpar Quiz</button>
+                </section>
+            </form>
+
+            <article id="resultado-quiz" aria-live="polite"></article>
+        </section>
+
+          <section class="final">
             <h2>Keep Learning, Keep Growing!</h2>
             <p>Coloque essas dicas em prática hoje mesmo e construa sua evolução com constância.</p>
             <a href="#inicio" class="botao">Voltar ao Início</a>
         </section>
+        
     </main>
 
     <footer>
