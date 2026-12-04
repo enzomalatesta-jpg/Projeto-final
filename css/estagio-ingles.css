@@ -2,12 +2,12 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    font-family: Arial, sans-serif;
 }
 
 body {
     font-family: Arial, sans-serif;
     background-color: #f2f2f2;
-    color: #222222;
 }
 
 header {
@@ -65,8 +65,8 @@ header p {
 main {
     display: flex;
     flex-direction: column;
-    margin-left: 200px;
-    margin-right: 200px;
+    padding-left: 200px;
+    padding-right: 200px;
 }
 
 #destaque-estagio {
@@ -78,10 +78,6 @@ main {
     align-items: center;
     gap: 30px;
     margin-bottom: 25px;
-}
-
-.texto-destaque {
-    width: 600px;
 }
 
 .texto-destaque h2 {
@@ -101,15 +97,13 @@ main {
 }
 
 #painel-vagas {
-    width: 100%;
     display: flex;
     justify-content: space-between;
     gap: 25px;
     margin-bottom: 25px;
 }
 
-.coluna-info {
-    width: 340px;
+#coluna-info {
     background-color: #900000;
     color: #ffffff;
     padding: 32px;
@@ -117,22 +111,25 @@ main {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    gap: 14px;
+    letter-spacing: 1px;
+    word-spacing: 2px;
+    gap: 25px;
+    flex:1;
 }
 
-.coluna-info h2 {
+#coluna-info h2 {
     font-size: 24px;
 }
 
-.coluna-info p {
+#coluna-info p {
     font-size: 16px;
 }
 
 #lista-estagios {
-    width: 1500px;
     display: flex;
     flex-direction: column;
     gap: 16px;
+    flex: 3;
 }
 
 .linha-estagio {
@@ -146,17 +143,15 @@ main {
 }
 
 .linha-estagio:hover {
-    background-color: #fff3f3;
+    background-color: #e7e7e7;
 }
 
 .linha-estagio h3 {
-    width: 340px;
     color: #900000;
     font-size: 19px;
 }
 
 .linha-estagio p {
-    width: 660px;
     font-size: 15px;
 }
 
@@ -183,16 +178,16 @@ main {
 }
 
 .grade-cards {
-    width: 1400px;
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-between;
+    justify-content: space-around;
 }
 
 .card {
     width: 310px;
     background-color: #fff3f3;
     padding: 22px;
+    margin-bottom: 40px;
     border-radius: 8px;
 }
 
