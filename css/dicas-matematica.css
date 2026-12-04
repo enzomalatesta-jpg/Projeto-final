@@ -53,8 +53,10 @@ header p {
 
 main {
     width: 90%;
-    max-width: 1100px;
-    margin: 35px auto;
+    margin-top: 35px;
+    margin-bottom: 35px;
+    margin-left: auto;
+    margin-right: auto;
 }
 
 main section {
@@ -76,8 +78,6 @@ main section p {
     line-height: 1.6;
 }
 
-/* ETIQUETAS */
-
 .etiqueta {
     display: inline-block;
     background-color: #ffe5e5;
@@ -87,8 +87,6 @@ main section p {
     font-size: 11px;
     margin-bottom: 12px;
 }
-
-/* DESTAQUE INICIAL */
 
 .destaque {
     background-color: #900000;
@@ -115,7 +113,7 @@ main section p {
     padding: 22px;
     margin-top: 15px;
     border-radius: 9px;
-    border-bottom: 4px solid #900000;
+
 }
 
 .mini-card:hover {
@@ -194,4 +192,66 @@ footer h3 {
 footer p {
     font-size: 14px;
     margin-bottom: 5px;
+}
+
+
+.titulo-quiz {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.questao-quiz {
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 15px;
+    background-color: #ffffff;
+}
+
+.questao-quiz h3 {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.alternativa-label {
+    display: flex;
+    align-items: center;
+    
+    padding: 10px;
+    border-radius: 6px;
+}
+
+.alternativa-label:hover {
+    background-color: #f3f4f6;
+}
+
+.correta {
+    background-color: #dcfce7;
+    border: #16a34a;
+}
+
+.incorreta {
+    background-color: #fee2e2;
+    border:#dc2626;
+}
+
+.acoes-quiz {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: flex-end;
+}
+
+.btn-secundario {
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#resultado-quiz {
+    display: none;
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: #e9eff5;
+    font-size: 15px;
 }
