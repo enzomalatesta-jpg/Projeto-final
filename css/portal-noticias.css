@@ -7,24 +7,10 @@
 
 body {
     background-color: #f8f9fa;
-    color: #2b2b2b;
-    line-height: 1.6;
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
 }
 
-/* Animação de entrada da página */
-@keyframes surgir {
-    0% {
-        opacity: 0;
-    }
-    100% {
-        opacity: 1;
-    }
-}
 
-/* ================= CABEÇALHO ================= */
+
 header {
     background-color: #992222;
     color: #ffffff;
@@ -54,12 +40,10 @@ header section {
     gap: 12px;
 }
 
-/* ================= BOTÕES ================= */
+
+
 .botao-branco, .botao-transparente, .botao-vinho, .botao-outline {
-    padding-top: 10px;
-    padding-bottom: 10px;
-    padding-right: 18px;
-    padding-left: 18px;
+    padding: 10px;
     border-radius: 10px;
     text-decoration: none;
     font-size: 15px;
@@ -106,19 +90,14 @@ header section {
     color: #ffffff;
 }
 
-/* ================= ESTRUTURA GERAL ================= */
-main {
-    flex: 1;
-}
+
+
 
 .container {
-    max-width: 1120px;
-    width: 100%;
-    margin: auto;
     padding-top: 40px;
     padding-bottom: 40px;
-    padding-right: 24px;
-    padding-left: 24px;
+    padding-right: 240px;
+    padding-left: 240px;
     animation: surgir 0.5s ease;
 }
 
@@ -128,16 +107,6 @@ main {
     margin-bottom: 20px;
 }
 
-.tag-categoria {
-    background-color: #ffe0e0;
-    color: #691717;
-    padding-top: 4px;
-    padding-bottom: 4px;
-    padding-right: 12px;
-    padding-left: 12px;
-    border-radius: 20px;
-    font-size: 12px;
-}
 
 /* ================= BANNER DA PÁGINA ================= */
 .banner-pagina {
@@ -157,70 +126,16 @@ main {
 
 .banner-pagina p {
     font-size: 17px;
-    opacity: 0.92;
-    max-width: 760px;
+    opacity: 0.9;
 }
 
-/* ================= SUBNAVEGAÇÃO E FILTROS ================= */
-.subnav-materia {
-    background-color: #ffffff;
-    border: 1px solid #eadada;
-    border-radius: 16px;
-    padding-top: 16px;
-    padding-bottom: 16px;
-    padding-right: 22px;
-    padding-left: 22px;
-    margin-bottom: 32px;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: 14px;
-}
 
-.subnav-materia strong {
-    color: #691717;
-    font-size: 15px;
-}
 
-.subnav-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-}
 
-.barra-filtros {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-bottom: 28px;
-}
-
-.barra-controle-noticias {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
-    align-items: center;
-    gap: 16px;
-    margin-bottom: 28px;
-}
-
-.contador-noticias {
-    font-size: 14px;
-    font-weight: 700;
-    color: #691717;
-    background-color: #ffe0e0;
-    padding-top: 8px;
-    padding-bottom: 8px;
-    padding-right: 16px;
-    padding-left: 16px;
-    border-radius: 20px;
-}
-
-/* ================= LISTAGEM DE NOTÍCIAS ================= */
 .lista-cards {
     display: flex;
     flex-wrap: wrap;
+    justify-content: flex-start;
     gap: 24px;
     margin-bottom: 40px;
     margin-top: 20px;
@@ -228,9 +143,9 @@ main {
 
 .card-branco {
     flex: 1;
-    min-width: 300px;
-    background-color: #ffffff;
-    border: 1px solid #eadada;
+    min-width: 330px;
+    max-width: 330px;
+    border: #6917174d solid 1px;
     border-radius: 18px;
     padding: 26px;
     display: flex;
@@ -245,35 +160,23 @@ main {
     border-color: #992222;
 }
 
-.card-branco h3,
-.card-branco h4 {
+.card-branco h3, .card-branco h4 {
     font-size: 20px;
     color: #691717;
 }
 
 .card-branco p {
     font-size: 15px;
-    color: #4d4d4d;
+    opacity: 0.9;
 }
 
 .card-noticia img {
-    width: 100%;
     height: 155px;
     object-fit: cover;
     border-radius: 12px;
 }
 
-.data-noticia {
-    font-size: 13px;
-    color: #777777;
-    font-weight: 600;
-}
 
-.oculto {
-    display: none;
-}
-
-/* ================= RODAPÉ ================= */
 footer {
     background-color: #4a1111;
     color: #ffffff;
@@ -300,7 +203,7 @@ footer {
     margin-top: 4px;
 }
 
-footer nav {
+footer section {
     display: flex;
     flex-wrap: wrap;
     gap: 18px;
@@ -310,4 +213,8 @@ footer a {
     color: #ffe0e0;
     text-decoration: none;
     font-size: 14px;
+}
+
+footer a:hover {
+    text-decoration: underline;
 }
