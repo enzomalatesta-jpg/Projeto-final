@@ -105,15 +105,6 @@ main {
     color: #2b2b2b;
 }
 
-.tag-categoria {
-    align-self: flex-start;
-    background-color: #ffe0e0;
-    color: #551919;
-    padding: 4px 12px;
-    border-radius: 20px;
-    font-size: 12px;
-}
-
 
 
 footer {
@@ -148,16 +139,13 @@ footer a {
     color: #ffe0e0;
     text-decoration: none;
     font-size: 14px;
-    transition: opacity 0.2s ease;
 }
 
 footer a:hover {
-    opacity: 0.75;
     text-decoration: underline;
 }
 
 
-/* ================= NOTÍCIA INDIVIDUAL (pages/noticias/noticia-XX.html) ================= */
 .navegacao-topo-artigo {
     display: flex;
     flex-wrap: wrap;
@@ -183,7 +171,6 @@ footer a:hover {
 
 .meta-noticia {
     font-size: 14px;
-    color: #6b6b6b;
     display: flex;
     flex-wrap: wrap;
     gap: 18px;
@@ -194,7 +181,7 @@ footer a:hover {
     max-height: 360px;
     object-fit: cover;
     border-radius: 16px;
-    transition: transform 0.35s;
+    transition: transform 0.3s;
 }
 
 .artigo-noticia img:hover {
@@ -203,26 +190,6 @@ footer a:hover {
 
 .artigo-noticia p {
     font-size: 16px;
-    color: #333333;
-}
-
-.destaque-noticia {
-    background-color: #ffe0e0;
-    border-radius: 12px;
-    padding: 20px;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-}
-
-.destaque-noticia h3 {
-    color: #551919;
-    font-size: 16px;
-}
-
-.destaque-noticia p {
-    color: #4a3535;
-    font-size: 15px;
 }
 
 .navegacao-noticias {
