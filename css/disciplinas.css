@@ -41,10 +41,7 @@ header section {
 }
 
 .botao-branco, .botao-transparente, .botao-vinho, .botao-outline {
-    padding-top: 10px;
-    padding-bottom: 10px;
-    padding-right: 18px;
-    padding-left: 18px;
+    padding: 10px;
     border-radius: 10px;
     text-decoration: none;
     font-size: 15px;
@@ -104,7 +101,8 @@ header section {
     margin-bottom: 20px;
 }
 
-/* ================= BANNER DA PÁGINA ================= */
+
+
 .banner-pagina {
     background: linear-gradient(135deg, #992222, #691717);
     color: #ffffff;
@@ -167,7 +165,6 @@ header section {
 
 
 
-/* ================= CARDS DAS OUTRAS EQUIPES ================= */
 .card-branco {
     width: 320px;
     background-color: #ffffff;
@@ -206,7 +203,6 @@ header section {
 }
 
 
-/* ================= RODAPÉ ================= */
 footer {
     background-color: #4a1111;
     color: #ffffff;
