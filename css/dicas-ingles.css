@@ -124,7 +124,7 @@ main section p {
 }
 
 
-.mini-card {
+.card {
     background-color: #fff0f0;
     padding: 22px;
     margin-bottom: 15px;
@@ -132,19 +132,19 @@ main section p {
 }
 
 
-.mini-card:hover {
+.card:hover {
     background-color: #f8dddd;
 }
 
 
-.mini-card h3 {
+.card h3 {
     color: #900000;
     font-size: 19px;
     margin-bottom: 10px;
 }
 
 
-.mini-card p {
+.card p {
     font-size: 14px;
 }
 
@@ -206,6 +206,35 @@ main section p {
     background-color: #dcfce7;
     border: #16a34a;
 }
+
+.incorreta {
+    background-color: #fee2e2;
+    border:#dc2626;
+}
+
+.acoes-quiz {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-items: flex-end;
+    font-size: 20px;
+}
+
+.btn-secundario {
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#resultado-quiz {
+    display: none;
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 10px;
+    background-color: #e9eff5;
+    font-size: 200px;
+}
+
 
 .curiosidades {
     background-color: #fffdfd;

@@ -13,14 +13,26 @@ body {
 
 header {
     background-color: #900000;
-    color: white;
+    color: #ffffff;
     text-align: center;
-    padding: 40px;
+    padding: 35px;
+    margin-bottom: 25px;
+}
+
+#titulo-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#titulo-header img {
+    width: 48px;
 }
 
 header h1 {
     font-size: 36px;
-    margin-bottom: 8px;
+    margin-bottom: 5px;
 }
 
 header p {
@@ -29,34 +41,33 @@ header p {
 
 #menu {
     display: flex;
-    text-align: center;
-    margin-top: 25px;
-    background-color: white;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 12px;
+    margin-top: 22px;
+    background-color: #ffffff;
     padding: 12px;
     border-radius: 8px;
-    justify-content: space-around;
 }
 
 #menu a {
-    display: inline-block;
     color: #900000;
     text-decoration: none;
     padding: 9px;
-    border-radius: 5px;
-    margin-left: 10px;
+    border-radius: 6px;
+    font-size: 15px;
 }
 
 #menu a:hover {
     background-color: #900000;
-    color: white;
+    color: #ffffff;
 }
 
 main {
-    width: 90%;
     margin-top: 35px;
     margin-bottom: 35px;
-    margin-left: auto;
-    margin-right: auto;
+    margin-left: 200px;
+    margin-right: 200px;
 }
 
 main section {
@@ -75,18 +86,8 @@ main section h2 {
 main section p {
     font-size: 16px;
     margin-bottom: 15px;
-    line-height: 1.6;
 }
 
-.etiqueta {
-    display: inline-block;
-    background-color: #ffe5e5;
-    color: #900000;
-    padding: 5px 12px;
-    border-radius: 20px;
-    font-size: 11px;
-    margin-bottom: 12px;
-}
 
 .destaque {
     background-color: #900000;
@@ -131,11 +132,10 @@ main section p {
 }
 
 .botao {
-    display: inline-block;
     background-color: #900000;
     color: white;
     text-decoration: none;
-    padding: 11px 18px;
+    padding: 11px;
     margin-top: 10px;
     border-radius: 6px;
 }
@@ -215,7 +215,6 @@ footer p {
 .alternativa-label {
     display: flex;
     align-items: center;
-    
     padding: 10px;
     border-radius: 6px;
 }
@@ -248,7 +247,6 @@ footer p {
 }
 
 #resultado-quiz {
-    display: none;
     margin-top: 15px;
     padding: 15px;
     border-radius: 10px;
