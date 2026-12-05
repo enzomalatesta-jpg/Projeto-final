@@ -2,7 +2,6 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: Arial, sans-serif;
 }
 
 body {
@@ -111,8 +110,6 @@ main {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    letter-spacing: 1px;
-    word-spacing: 2px;
     gap: 25px;
     flex:1;
 }

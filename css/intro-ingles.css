@@ -125,7 +125,6 @@ main section p {
 
 .card p {
     font-size: 15px;
-    margin-bottom: 0;
 }
 
 .botao {
@@ -139,7 +138,7 @@ main section p {
 }
 
 .botao:hover {
-    background-color: #600000;
+    background-color: #530101;
 }
 
 .destaque .botao {
