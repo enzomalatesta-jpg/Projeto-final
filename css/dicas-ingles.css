@@ -173,6 +173,20 @@ main section p {
     background-color: #eeeeee;
 }
 
+#video{
+     display: flex;
+     justify-content: center;
+     background-color: #f1d2d2;
+     font-size: x-large;
+     max-width: 200px;
+     border-radius: 20px;
+}
+
+#video:hover {
+    background-color:  #900000;
+    color: white;
+}
+
 .titulo-quiz {
     text-align: center;
     margin-bottom: 20px;
