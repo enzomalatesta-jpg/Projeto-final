@@ -44,6 +44,10 @@ header section {
     padding-left: 200px;
 }
 
+main {
+    animation: aparecer 1s;
+}
+
 #intro {
     background: linear-gradient(135deg, #992222, #691717);
     color: #ffffff;
@@ -54,7 +58,6 @@ header section {
     align-items: center;
     justify-content: space-around;
     gap: 30px;
-    animation: aparecer 2s;
 }
 
 @keyframes aparecer {
@@ -135,20 +138,26 @@ header section {
 }
 
 .card-disciplina {
+    border: #6917174d solid 1px;
     background-color: #ffffff;
     border-radius: 16px;
     padding: 28px;
     display: flex;
     flex-direction: column;
     gap: 16px;
+    transition: transform 0.3s;
 }
 
+.card-disciplina:hover {
+    border: #992222 solid 1px;
+    transform: translateY(-4px);
+}
 
 .card-disciplina a {
-    text-decoration: none;
-    text-decoration: underline;
-    color:#992222
+    width: fit-content; /* pesquisamos esse fit-content para resolver um problema que tivemos com o esticamento do botão*/
 }
+
+
 .card-disciplina h4 {
     font-size: 24px;
     color: #2b2b2b;
