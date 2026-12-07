@@ -173,16 +173,20 @@ main section p {
     background-color: #eeeeee;
 }
 
-#video{
-     display: flex;
-     justify-content: center;
-     background-color: #f1d2d2;
-     font-size: x-large;
-     max-width: 200px;
-     border-radius: 20px;
+#videos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+#videos video{ 
+    display: flex;
+    justify-content: center;
+    width: 400px;
+    border-radius: 20px;
+    border: #000 1px solid;
 }
 
-#video:hover {
+#videos video:hover {
     background-color:  #900000;
     color: white;
 }
