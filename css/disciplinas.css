@@ -234,12 +234,12 @@ footer section {
     gap: 18px;
 }
 
-#opcoes-footer a {
+footer a {
     color: #ffe0e0;
     text-decoration: none;
     font-size: 14px;
 }
 
-#opcoes-footer:hover {
+footer a:hover {
     text-decoration: underline;
 }
