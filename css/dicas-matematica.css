@@ -194,6 +194,23 @@ footer p {
     margin-bottom: 5px;
 }
 
+#videos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+#videos video{ 
+    display: flex;
+    justify-content: center;
+    width: 400px;
+    border-radius: 20px;
+    border: #000 1px solid;
+    transition: transform 0.3s;
+}
+
+#videos video:hover {
+transform: translateY(-4px);
+}
 
 .titulo-quiz {
     text-align: center;
