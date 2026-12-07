@@ -177,11 +177,13 @@ main {
 .grade-cards {
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-around;
+    justify-content: left;
+    gap: 30px;
 }
 
 .card {
-    width: 310px;
+    min-width: 310px;
+    max-width: 310px;
     background-color: #fff3f3;
     padding: 22px;
     margin-bottom: 40px;

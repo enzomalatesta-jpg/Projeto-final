@@ -178,7 +178,7 @@ footer a:hover {
 }
 
 .artigo-noticia img {
-    max-height: 360px;
+    max-height: 60vh;
     object-fit: cover;
     border-radius: 16px;
     transition: transform 0.3s;
@@ -190,6 +190,10 @@ footer a:hover {
 
 .artigo-noticia p {
     font-size: 16px;
+}
+
+#ultimo-artigo {
+    margin-top: 80px;
 }
 
 .navegacao-noticias {
