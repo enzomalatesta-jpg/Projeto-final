@@ -98,7 +98,6 @@ header section {
     padding-bottom: 40px;
     padding-right: 240px;
     padding-left: 240px;
-    animation: surgir 0.5s ease;
 }
 
 .titulo-secao {
@@ -108,7 +107,8 @@ header section {
 }
 
 
-/* ================= BANNER DA PÁGINA ================= */
+
+
 .banner-pagina {
     background: linear-gradient(135deg, #992222, #691717);
     color: #ffffff;
@@ -143,8 +143,7 @@ header section {
 
 .card-branco {
     flex: 1;
-    min-width: 330px;
-    max-width: 330px;
+    width: 330px;
     border: #6917174d solid 1px;
     border-radius: 18px;
     padding: 26px;
@@ -152,7 +151,7 @@ header section {
     flex-direction: column;
     justify-content: space-between;
     gap: 16px;
-    transition: transform 0.3s, border-color 0.3s;
+    transition: transform 0.3s;
 }
 
 .card-branco:hover {
