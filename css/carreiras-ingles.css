@@ -38,6 +38,11 @@ header p {
     font-size: 17px;
 }
 
+#destaque-carreiras img{
+max-width: 400px;
+border-radius: 15px;
+}
+
 #menu {
     display: flex;
     flex-wrap: wrap;
@@ -54,7 +59,6 @@ header p {
     text-decoration: none;
     padding: 9px;
     border-radius: 6px;
-    font-size: 15px;
 }
 
 #menu a:hover {
@@ -76,9 +80,13 @@ main {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
     gap: 30px;
     margin-bottom: 25px;
+    text-align: center;
 }
+
+
 
 .texto-destaque {
     width: 600px;
@@ -95,10 +103,7 @@ main {
     margin-bottom: 14px;
 }
 
-#destaque-carreiras img {
-    width: 340px;
-    border-radius: 8px;
-}
+
 
 .secao-cards {
     background-color: #ffffff;
@@ -152,15 +157,12 @@ main {
 }
 
 #painel-crescimento {
-    width: 100%;
     display: flex;
-    justify-content: space-between;
     gap: 25px;
     margin-bottom: 25px;
 }
 
 .coluna-info {
-    width: 340px;
     background-color: #900000;
     color: #ffffff;
     padding: 32px;
@@ -169,21 +171,23 @@ main {
     flex-direction: column;
     justify-content: center;
     gap: 14px;
+    flex: 1
 }
 
 .coluna-info h2 {
     font-size: 24px;
-}
+}   
 
 .coluna-info p {
     font-size: 16px;
 }
 
 #lista-niveis {
-    width: 640px;
     display: flex;
     flex-direction: column;
+    justify-content: space-around;
     gap: 16px;
+    flex: 3
 }
 
 .linha-nivel {
@@ -193,7 +197,6 @@ main {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 20px;
 }
 
 .linha-nivel:hover {
@@ -201,13 +204,11 @@ main {
 }
 
 .linha-nivel h3 {
-    width: 340px;
     color: #900000;
     font-size: 19px;
 }
 
 .linha-nivel p {
-    width: 660px;
     font-size: 15px;
 }
 
@@ -244,6 +245,7 @@ main {
 }
 
 footer {
+    margin-top: 20px;
     background-color: #600000;
     color: #ffffff;
     text-align: center;

@@ -80,7 +80,6 @@ header p {
     justify-content: space-between;
     gap: 20px;
     margin: 20px;
-    padding: 0;
     background-color: #ffffff;
 }
 
@@ -103,7 +102,6 @@ header p {
 
 .mini-card p {
     font-size: 15px;
-    margin-bottom: 0;
 }
 
 
@@ -133,7 +131,6 @@ main section p {
 }
 
 .botao {
-    display: inline-block;
     background-color: #900000;
     color: #ffffff;
     text-decoration: none;

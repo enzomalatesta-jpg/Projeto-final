@@ -17,7 +17,11 @@ header {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+
 }
+
 
 header h1 {
     font-size: 30px;
@@ -28,11 +32,20 @@ header h1 a {
     text-decoration: none;
 }
 
+header section {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
 .alinhamento-principal {
     padding-top: 40px;
     padding-bottom: 40px;
     padding-right: 200px;
     padding-left: 200px;
+}
+
+main {
+    animation: aparecer 1s;
 }
 
 #intro {
@@ -46,6 +59,16 @@ header h1 a {
     justify-content: space-around;
     gap: 30px;
 }
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
 
 #intro article {
     display: flex;
@@ -115,21 +138,26 @@ header h1 a {
 }
 
 .card-disciplina {
+    border: #6917174d solid 1px;
     background-color: #ffffff;
-    border: 1px solid #e6d8d8;
     border-radius: 16px;
     padding: 28px;
     display: flex;
     flex-direction: column;
     gap: 16px;
+    transition: transform 0.3s;
 }
 
+.card-disciplina:hover {
+    border: #992222 solid 1px;
+    transform: translateY(-4px);
+}
 
 .card-disciplina a {
-    text-decoration: none;
-    text-decoration: underline;
-    color:#992222
+    width: fit-content; /* pesquisamos esse fit-content para resolver um problema que tivemos com o esticamento do botão*/
 }
+
+
 .card-disciplina h4 {
     font-size: 24px;
     color: #2b2b2b;
@@ -254,11 +282,9 @@ footer {
 }
 
 .footer-conteudo {
-    max-width: 1120px;
-    margin: 0 auto;
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-between;
+    justify-content: space-around;
     align-items: center;
     gap: 20px;
 }
@@ -286,9 +312,6 @@ footer a:hover {
 }
 
 
-
-
-
 .titulo-secao {
     font-size: 26px;
     color: #2b2b2b;
@@ -302,10 +325,7 @@ footer a:hover {
 
 
 .botao-branco, .botao-transparente, .botao-vinho, .botao-outline {
-    padding-top: 10px;
-    padding-bottom: 10px;
-    padding-right: 18px;
-    padding-left: 18px;
+    padding: 10px;
     border-radius: 10px;
     text-decoration: none;
     font-size: 15px;
@@ -340,7 +360,6 @@ footer a:hover {
 
 .botao-outline {
     color: #992222;
-    border: 2px solid #992222;
     font-size: 14px;
 }
 
