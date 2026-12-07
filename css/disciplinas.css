@@ -213,11 +213,9 @@ footer {
 }
 
 .footer-conteudo {
-    max-width: 1120px;
-    margin: 0 auto;
     display: flex;
     flex-wrap: wrap;
-    justify-content: space-between;
+    justify-content: space-around;
     align-items: center;
     gap: 20px;
 }
