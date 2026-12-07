@@ -119,14 +119,15 @@ header section {
     display: flex;
     justify-content: flex-start;
     flex-wrap: wrap;
-    gap: 24px;
+    gap: 30px;
 }
 
-#materias-detalhe {
+#nossa-equipe {
     max-width: 1120px;
 }
 .card-trio {
     width: 250px;
+    max-width: 250px;
     background-color: #ffffff;
     border: #6917174d  1px solid;
     border-radius: 16px;
@@ -199,12 +200,11 @@ header section {
 
 .card-proposito h4 {
     font-size: 20px;
-    color: #2b2b2b;
 }
 
 .card-proposito p {
     font-size: 14px;
-    color: #555555;
+    opacity: 0.7;
 }
 
 
@@ -214,7 +214,6 @@ header section {
     border-radius: 20px;
     padding: 36px;
     display: flex;
-    flex-direction: row;
     align-items: center;
     gap: 32px;
 }
@@ -230,12 +229,11 @@ header section {
 
 .sobre-texto-propositoing h3 {
     font-size: 26px;
-    color: #2b2b2b;
 }
 
 .sobre-texto-propositoing p {
     font-size: 16px;
-    color: #4f4f4f;
+    opacity: 0.8;
 }
 
 .sobre-destaquesing {
@@ -255,14 +253,13 @@ header section {
     padding-left: 20px;
 }
 
-.item-ing strong {
+.item-ing p strong {
     font-size: 18px;
     color: #691717;
 }
 
 .item-ing p {
     font-size: 14px;
-    color: #554848;
 }
 
 
